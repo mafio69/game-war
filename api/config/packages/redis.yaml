@@ -1,0 +1,6 @@
+# config/packages/redis.yaml
+services:
+    Redis:
+        class: Predis\Client
+        arguments:
+            - '%env(REDIS_DSN)%'

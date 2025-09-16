@@ -1,0 +1,65 @@
+# Git
+.git
+.gitignore
+
+# Docker
+.docker
+docker-compose.override.yml
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+*~
+
+# Symfony
+api/var/
+api/vendor/
+api/public/bundles/
+api/.env.local
+api/.env.local.php
+api/.env.*.local
+
+# Frontend
+frontend/node_modules
+frontend/.git
+frontend/.env.local
+frontend/.env.*.local
+frontend/dist
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/coverage
+frontend/.nyc_output
+
+# General
+*.log
+*.cache
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Test coverage and reports
+coverage/
+.nyc_output/
+tests/coverage/
+
+# Build artifacts
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
+# Temp files
+*.swp
+*.swo
+*~
+tmp/
+temp/
